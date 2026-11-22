@@ -4,6 +4,9 @@ This guide covers the shipped board, CLI, desktop, and export capabilities.
 Start with **synthetic data**. Power BI refresh and final production/release
 verification remain separate, unfinished work.
 
+Prefer a visual introduction? [Watch the product review and follow the UI walkthrough](https://normanmul.github.io/Pronoia/).
+The web page is a static showcase, not a browser version of the workflow application.
+
 ## 1. Prepare your workstation
 
 Use Windows for the verified desktop path. Install Node.js 22.17 or later in

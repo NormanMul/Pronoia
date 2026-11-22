@@ -12,6 +12,49 @@ reviewed evidence, and reporting exports.
 
 **AI proposes. Humans decide. GitHub records the decision.**
 
+## Watch the product review
+
+[![Pronoia product review: an actual five-column assessment board with synthetic data](docs/assets/product-review.jpg)](https://normanmul.github.io/Pronoia/#review)
+
+**[Play the narrated 60-second review](https://normanmul.github.io/Pronoia/#review)**
+· [Explore the web walkthrough](https://normanmul.github.io/Pronoia/#walkthrough)
+· [Download MP4](docs/assets/product-review.mp4)
+
+Actual Electron UI, English narration/captions and an original soundtrack.
+All records are synthetic. No customer data, physical meeting capture or
+authoritative GitHub decision is produced in the demonstration.
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://normanmul.github.io/Pronoia/#walkthrough"><img src="docs/assets/02-board.png" alt="Actual Pronoia board showing five stages, priorities and fictional owners" width="540"></a>
+      <strong>See ownership and progress.</strong><br>
+      Five stages, severity, priority and clear responsibility.
+    </td>
+    <td width="50%">
+      <a href="https://normanmul.github.io/Pronoia/#walkthrough"><img src="docs/assets/05-ai-review.png" alt="Actual editable AI proposal with observation, reason and remediation" width="540"></a>
+      <strong>Review the AI suggestion.</strong><br>
+      Edit the proposal; a human decides whether to publish.
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>More real UI: consent, evidence, independent validation and exports</strong></summary>
+
+| Step                      | Actual product screenshot                                                           | What to inspect                                                           |
+| ------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| 1. Notify and scope       | [![Session consent](docs/assets/01-consent.png)](docs/assets/01-consent.png)        | Participant notice, cloud approval and selected synthetic scope           |
+| 2. Inspect the finding    | [![Finding details](docs/assets/03-finding.png)](docs/assets/03-finding.png)        | Expected versus observed result, remediation steps and evidence           |
+| 3. Validate independently | [![Human review](docs/assets/04-human-review.png)](docs/assets/04-human-review.png) | Four-eyes rules and an unsubmitted human-command preview                  |
+| 4. Stay transparent       | [![Synthetic session](docs/assets/06-session.png)](docs/assets/06-session.png)      | Reachable Pause/Stop and fictional transcript text; physical audio is off |
+| 5. Export reviewed data   | [![Export review](docs/assets/07-export.png)](docs/assets/07-export.png)            | Sharing warning, output destination and fictional export counts           |
+
+The [web walkthrough](https://normanmul.github.io/Pronoia/#walkthrough) explains
+all seven screens and links to the setup and governance guides.
+
+</details>
+
 [Get started](docs/getting-started.md) ·
 [Desktop guide](docs/desktop.md) ·
 [Security and AI](docs/security-and-ai.md) ·

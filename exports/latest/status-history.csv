@@ -1,0 +1,121 @@
+date,assessment,status,count
+2026-11-20,Code Security - Contoso Apps,todo,17
+2026-11-20,Code Security - Contoso Apps,in-progress,0
+2026-11-20,Code Security - Contoso Apps,validate,0
+2026-11-20,Code Security - Contoso Apps,blocked,0
+2026-11-20,Code Security - Contoso Apps,done,0
+2026-11-20,Security Readiness - Contoso,todo,19
+2026-11-20,Security Readiness - Contoso,in-progress,1
+2026-11-20,Security Readiness - Contoso,validate,0
+2026-11-20,Security Readiness - Contoso,blocked,0
+2026-11-20,Security Readiness - Contoso,done,0
+2026-11-20,Synthetic vulnerable application,todo,20
+2026-11-20,Synthetic vulnerable application,in-progress,0
+2026-11-20,Synthetic vulnerable application,validate,0
+2026-11-20,Synthetic vulnerable application,blocked,0
+2026-11-20,Synthetic vulnerable application,done,0
+2026-11-21,Code Security - Contoso Apps,todo,38
+2026-11-21,Code Security - Contoso Apps,in-progress,0
+2026-11-21,Code Security - Contoso Apps,validate,0
+2026-11-21,Code Security - Contoso Apps,blocked,0
+2026-11-21,Code Security - Contoso Apps,done,0
+2026-11-21,Security Readiness - Contoso,todo,19
+2026-11-21,Security Readiness - Contoso,in-progress,1
+2026-11-21,Security Readiness - Contoso,validate,0
+2026-11-21,Security Readiness - Contoso,blocked,0
+2026-11-21,Security Readiness - Contoso,done,0
+2026-11-21,Synthetic vulnerable application,todo,20
+2026-11-21,Synthetic vulnerable application,in-progress,0
+2026-11-21,Synthetic vulnerable application,validate,0
+2026-11-21,Synthetic vulnerable application,blocked,0
+2026-11-21,Synthetic vulnerable application,done,0
+2026-11-22,Code Security - Contoso Apps,todo,38
+2026-11-22,Code Security - Contoso Apps,in-progress,0
+2026-11-22,Code Security - Contoso Apps,validate,0
+2026-11-22,Code Security - Contoso Apps,blocked,0
+2026-11-22,Code Security - Contoso Apps,done,0
+2026-11-22,Security Readiness - Contoso,todo,19
+2026-11-22,Security Readiness - Contoso,in-progress,1
+2026-11-22,Security Readiness - Contoso,validate,0
+2026-11-22,Security Readiness - Contoso,blocked,0
+2026-11-22,Security Readiness - Contoso,done,0
+2026-11-22,Synthetic vulnerable application,todo,20
+2026-11-22,Synthetic vulnerable application,in-progress,0
+2026-11-22,Synthetic vulnerable application,validate,0
+2026-11-22,Synthetic vulnerable application,blocked,0
+2026-11-22,Synthetic vulnerable application,done,0
+2026-11-23,Code Security - Contoso Apps,todo,38
+2026-11-23,Code Security - Contoso Apps,in-progress,0
+2026-11-23,Code Security - Contoso Apps,validate,0
+2026-11-23,Code Security - Contoso Apps,blocked,0
+2026-11-23,Code Security - Contoso Apps,done,0
+2026-11-23,Security Readiness - Contoso,todo,19
+2026-11-23,Security Readiness - Contoso,in-progress,1
+2026-11-23,Security Readiness - Contoso,validate,0
+2026-11-23,Security Readiness - Contoso,blocked,0
+2026-11-23,Security Readiness - Contoso,done,0
+2026-11-23,Synthetic vulnerable application,todo,20
+2026-11-23,Synthetic vulnerable application,in-progress,0
+2026-11-23,Synthetic vulnerable application,validate,0
+2026-11-23,Synthetic vulnerable application,blocked,0
+2026-11-23,Synthetic vulnerable application,done,0
+2026-11-24,Code Security - Contoso Apps,todo,38
+2026-11-24,Code Security - Contoso Apps,in-progress,0
+2026-11-24,Code Security - Contoso Apps,validate,0
+2026-11-24,Code Security - Contoso Apps,blocked,0
+2026-11-24,Code Security - Contoso Apps,done,0
+2026-11-24,Security Readiness - Contoso,todo,19
+2026-11-24,Security Readiness - Contoso,in-progress,1
+2026-11-24,Security Readiness - Contoso,validate,0
+2026-11-24,Security Readiness - Contoso,blocked,0
+2026-11-24,Security Readiness - Contoso,done,0
+2026-11-24,Synthetic vulnerable application,todo,20
+2026-11-24,Synthetic vulnerable application,in-progress,0
+2026-11-24,Synthetic vulnerable application,validate,0
+2026-11-24,Synthetic vulnerable application,blocked,0
+2026-11-24,Synthetic vulnerable application,done,0
+2026-11-25,Code Security - Contoso Apps,todo,38
+2026-11-25,Code Security - Contoso Apps,in-progress,0
+2026-11-25,Code Security - Contoso Apps,validate,0
+2026-11-25,Code Security - Contoso Apps,blocked,0
+2026-11-25,Code Security - Contoso Apps,done,0
+2026-11-25,Security Readiness - Contoso,todo,19
+2026-11-25,Security Readiness - Contoso,in-progress,1
+2026-11-25,Security Readiness - Contoso,validate,0
+2026-11-25,Security Readiness - Contoso,blocked,0
+2026-11-25,Security Readiness - Contoso,done,0
+2026-11-25,Synthetic vulnerable application,todo,20
+2026-11-25,Synthetic vulnerable application,in-progress,0
+2026-11-25,Synthetic vulnerable application,validate,0
+2026-11-25,Synthetic vulnerable application,blocked,0
+2026-11-25,Synthetic vulnerable application,done,0
+2026-11-26,Code Security - Contoso Apps,todo,38
+2026-11-26,Code Security - Contoso Apps,in-progress,0
+2026-11-26,Code Security - Contoso Apps,validate,0
+2026-11-26,Code Security - Contoso Apps,blocked,0
+2026-11-26,Code Security - Contoso Apps,done,0
+2026-11-26,Security Readiness - Contoso,todo,19
+2026-11-26,Security Readiness - Contoso,in-progress,1
+2026-11-26,Security Readiness - Contoso,validate,0
+2026-11-26,Security Readiness - Contoso,blocked,0
+2026-11-26,Security Readiness - Contoso,done,0
+2026-11-26,Synthetic vulnerable application,todo,20
+2026-11-26,Synthetic vulnerable application,in-progress,0
+2026-11-26,Synthetic vulnerable application,validate,0
+2026-11-26,Synthetic vulnerable application,blocked,0
+2026-11-26,Synthetic vulnerable application,done,0
+2026-11-27,Code Security - Contoso Apps,todo,38
+2026-11-27,Code Security - Contoso Apps,in-progress,0
+2026-11-27,Code Security - Contoso Apps,validate,0
+2026-11-27,Code Security - Contoso Apps,blocked,0
+2026-11-27,Code Security - Contoso Apps,done,0
+2026-11-27,Security Readiness - Contoso,todo,19
+2026-11-27,Security Readiness - Contoso,in-progress,1
+2026-11-27,Security Readiness - Contoso,validate,0
+2026-11-27,Security Readiness - Contoso,blocked,0
+2026-11-27,Security Readiness - Contoso,done,0
+2026-11-27,Synthetic vulnerable application,todo,20
+2026-11-27,Synthetic vulnerable application,in-progress,0
+2026-11-27,Synthetic vulnerable application,validate,0
+2026-11-27,Synthetic vulnerable application,blocked,0
+2026-11-27,Synthetic vulnerable application,done,0

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-18T02:52:18.669Z",
+  "period": {
+    "start": "2026-12-11T02:52:18.669Z",
+    "end": "2026-12-18T02:52:18.669Z"
+  },
+  "row_counts": {
+    "findings.csv": 134,
+    "decisions.csv": 1,
+    "evidence.csv": 0,
+    "sessions.csv": 0,
+    "ai-proposals.csv": 0,
+    "status-history.csv": 435
+  },
+  "sha256": {
+    "ai-proposals.csv": "98a85f19ba52ba8902340043610ce4d5b05cf3903adb04eff4ab2498ccc89e40",
+    "decisions.csv": "8d7ad25a13e39c03f3edfacd3000e96d3738783f960010d2d395ff26342e4aaf",
+    "evidence.csv": "f8071989415dd213dd9dc4cde80f97dee9d64336218cb6e81d3d2ed8156e6a6b",
+    "findings.csv": "5ea60e836d806c197df5e92d17fc0b46e4c66f1a930cc523cdf21eab15e36aee",
+    "sessions.csv": "fbe6b8982d7fc32619cd8540bbc87a0f3f18101091afc09fdc2db1677d74d863",
+    "status-history.csv": "00e261ae34fb45f35f72e7219877f12a36d2fcc6c33a58d13b9c75a6b3939132"
+  }
+}

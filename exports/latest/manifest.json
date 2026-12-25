@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T02:52:18.669Z",
+  "generated_at": "2026-12-25T03:32:22.230Z",
   "period": {
-    "start": "2026-12-11T02:52:18.669Z",
-    "end": "2026-12-18T02:52:18.669Z"
+    "start": "2026-12-18T03:32:22.230Z",
+    "end": "2026-12-25T03:32:22.230Z"
   },
   "row_counts": {
     "findings.csv": 134,
@@ -11,14 +11,14 @@
     "evidence.csv": 0,
     "sessions.csv": 0,
     "ai-proposals.csv": 0,
-    "status-history.csv": 435
+    "status-history.csv": 540
   },
   "sha256": {
     "ai-proposals.csv": "98a85f19ba52ba8902340043610ce4d5b05cf3903adb04eff4ab2498ccc89e40",
     "decisions.csv": "8d7ad25a13e39c03f3edfacd3000e96d3738783f960010d2d395ff26342e4aaf",
     "evidence.csv": "f8071989415dd213dd9dc4cde80f97dee9d64336218cb6e81d3d2ed8156e6a6b",
-    "findings.csv": "5ea60e836d806c197df5e92d17fc0b46e4c66f1a930cc523cdf21eab15e36aee",
+    "findings.csv": "7739d296ae47e4df38f6866d020839632b33d56171aa25c0eef7b266bc546941",
     "sessions.csv": "fbe6b8982d7fc32619cd8540bbc87a0f3f18101091afc09fdc2db1677d74d863",
-    "status-history.csv": "00e261ae34fb45f35f72e7219877f12a36d2fcc6c33a58d13b9c75a6b3939132"
+    "status-history.csv": "5bc4f8cd3a88717bde4b8b2dcb9696575b4be1c30e0a4bdd00cb3191a8e4195a"
   }
 }
